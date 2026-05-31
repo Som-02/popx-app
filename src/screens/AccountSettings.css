@@ -1,0 +1,115 @@
+.account-screen {
+  justify-content: flex-start;
+  padding-top: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.account-header {
+  padding: 22px 24px 18px;
+}
+
+.account-header-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-body);
+  letter-spacing: 0.1px;
+}
+
+.account-divider-top {
+  width: 100%;
+  height: 1px;
+  border-top: 1.5px dashed #d8d8d8;
+}
+
+.account-profile-section {
+  padding: 28px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.profile-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #e0e0e0;
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.camera-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--purple-primary);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: background 0.15s ease;
+}
+
+.camera-btn:hover {
+  background: #5518e8;
+}
+
+.camera-btn svg {
+  width: 12px;
+  height: 12px;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark);
+  letter-spacing: -0.1px;
+}
+
+.profile-email {
+  font-size: 13px;
+  color: var(--text-gray);
+  font-weight: 400;
+}
+
+.profile-bio {
+  font-size: 14px;
+  color: var(--text-body);
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+.account-divider-bottom {
+  width: 100%;
+  height: 1px;
+  border-top: 1.5px dashed #d8d8d8;
+  margin-top: 8px;
+}

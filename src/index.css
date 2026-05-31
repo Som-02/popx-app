@@ -1,0 +1,39 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --purple-primary: #6c25ff;
+  --purple-light: #c9b8f4;
+  --purple-label: #6c25ff;
+  --text-dark: #1a1a2e;
+  --text-gray: #828282;
+  --text-body: #4a4a4a;
+  --bg-page: #f7f8f9;
+  --bg-card: #ffffff;
+  --border-color: #e0e0e0;
+  --input-border: #d0d0d0;
+  --btn-disabled: #b8b8b8;
+  --font-main: 'DM Sans', sans-serif;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-page);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
